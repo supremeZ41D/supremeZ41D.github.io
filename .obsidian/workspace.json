@@ -48,9 +48,23 @@
               "icon": "lucide-file",
               "title": "ccna_captures"
             }
+          },
+          {
+            "id": "0aba7a6475ec7ae7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "packet_analysis/malware_analysis_pcaps.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "malware_analysis_pcaps"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -214,8 +228,15 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "3e73481a77d1f8fb",
+  "active": "7df45ca0c2ae05bc",
   "lastOpenFiles": [
+    "packet_analysis/malware_analysis_images/luckyturkey_accountname.png",
+    "packet_analysis/malware_analysis_images/luckyturkey_src_hostname.png",
+    "packet_analysis/malware_analysis_images/luckyturkey_srcip_srcmac.png",
+    "packet_analysis/malware_analysis_images",
+    "packet_analysis/malware_analysis_images/luckturkey_NetSupportRAT_start.png",
+    "packet_analysis/malware_analysis_pcaps.md",
+    "packet_analysis/ccna_captures.md",
     "packet_analysis.md",
     "bible_notes/obidiah.md",
     "README.md",
@@ -233,11 +254,8 @@
     "packet_analysis/tcp_images/privateca_get_cacert.png",
     "packet_analysis/tcp_images/privateca_crl_download.png",
     "packet_analysis/tcp_images/privateca_cacrt_download.png",
-    "packet_analysis/tcp_images/privateca_3wayServer.png",
-    "packet_analysis/tcp_images/privateca_3wayClient.png",
     "packet_analysis/tcp_images",
     "bible",
-    "packet_analysis/cwnd_images/certsteep_cwnd_2.png",
     "packet_analysis/agent_enabled_images",
     "packet_analysis/agent_enabed_images",
     "packet_analysis/tcpfindings.md",
