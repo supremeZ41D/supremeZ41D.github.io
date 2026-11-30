@@ -12,3 +12,4 @@ Here you will find a list of pages showcasing some notes on my own packet analys
 - [General TCP Findings](/packet_analysis/tcpanalysis)
 - [DNS Findings](/packet_analysis/dns_findings)
 - [CCNA Captures](/packet_analysis/ccna_captures)
+- [Malware Analysis PCAPs](/packet_analysis/malware_analysis)
